@@ -381,7 +381,7 @@ a{color:inherit;text-decoration:none}
 .grace .gcta{margin:8px 12px 12px;height:34px;border-radius:999px;background:var(--blue);color:#fff;font-weight:600;font-size:15px;display:flex;align-items:center;justify-content:center}
 .gpop{position:fixed;inset:0;z-index:120;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;padding:24px}
 .gpop.on{display:flex}
-.gpop .gbox{width:min(1000px,100%);height:min(650px,100%);background:#fff;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 12px 40px rgba(0,0,0,.35)}
+.gpop .gbox{width:min(1200px,100%);height:min(681px,100%);background:#fff;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 12px 40px rgba(0,0,0,.35)}
 .gpop .ghd{display:flex;align-items:center;gap:10px;padding:10px 12px 10px 16px;border-bottom:1px solid rgba(0,0,0,.08)}
 .gpop .ghd .gav{width:36px;height:36px;border-radius:50%;background:#ddd center 20%/cover no-repeat;flex:none}
 .gpop .ghd .gn{flex:1;min-width:0;line-height:1.25}
@@ -389,8 +389,8 @@ a{color:inherit;text-decoration:none}
 .gpop .ghd .gn span{font-size:12px;color:var(--t2)}
 .gpop .ghd .gn span i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#3ad16b;margin-right:5px;vertical-align:1px}
 .gpop .gstage{position:relative;flex:1;overflow:hidden;background:#f9fafb}
-.gpop .gclip{position:absolute;left:0;top:0;width:1200px;height:610px;overflow:hidden;transform-origin:0 0}
-.gpop iframe{position:absolute;left:0;top:-67px;width:1200px;height:730px;border:0;background:#f9fafb}
+.gpop .gclip{position:absolute;left:0;top:0;width:1200px;height:592px;overflow:hidden;transform-origin:0 0}
+.gpop iframe{position:absolute;left:0;top:-79px;width:1200px;height:730px;border:0;background:#f9fafb}
 .gpop.mob .gclip{width:100%;height:100%;transform:none!important}
 .gpop.mob iframe{top:-63px;width:100%;height:calc(100% + 63px)}
 @media (max-width:768px){ .gpop{padding:0} .gpop .gbox{width:100%;height:100%;border-radius:0} }
@@ -588,7 +588,7 @@ const UNS_HIRE = "https://images.unsplash.com/photo-1563714272638-882a6309ba7d?w
 const LG = {
   airbnb:`<svg viewBox="0 0 48 48" width="100%" height="100%" aria-label="Airbnb"><rect width="48" height="48" fill="#fff"/><g transform="translate(10 10) scale(1.167)"><path d="M12.001 18.275c-1.353-1.697-2.148-3.184-2.413-4.457-.263-1.027-.16-1.848.291-2.465.477-.71 1.188-1.056 2.121-1.056s1.643.345 2.12 1.063c.446.61.558 1.432.286 2.465-.291 1.298-1.085 2.785-2.412 4.458zm9.601 1.14c-.185 1.246-1.034 2.28-2.2 2.783-2.253.98-4.483-.583-6.392-2.704 3.157-3.951 3.74-7.028 2.385-9.018-.795-1.14-1.933-1.695-3.394-1.695-2.944 0-4.563 2.49-3.927 5.382.37 1.565 1.352 3.343 2.917 5.332-.98 1.085-1.91 1.856-2.732 2.333-.636.344-1.245.558-1.828.609-2.679.399-4.778-2.2-3.825-4.88.132-.345.395-.98.845-1.961l.025-.053c1.464-3.178 3.242-6.79 5.285-10.795l.053-.132.58-1.116c.45-.822.635-1.19 1.351-1.643.346-.21.77-.315 1.246-.315.954 0 1.698.558 2.016 1.007.158.239.345.557.582.953l.558 1.089.08.159c2.041 4.004 3.821 7.608 5.279 10.794l.026.025.533 1.22.318.764c.243.613.294 1.222.213 1.858zm1.22-2.39c-.186-.583-.505-1.271-.9-2.094v-.03c-1.889-4.006-3.642-7.608-5.307-10.844l-.111-.163C15.317 1.461 14.468 0 12.001 0c-2.44 0-3.476 1.695-4.535 3.898l-.081.16c-1.669 3.236-3.421 6.843-5.303 10.847v.053l-.559 1.22c-.21.504-.317.768-.345.847C-.172 20.74 2.611 24 5.98 24c.027 0 .132 0 .265-.027h.372c1.75-.213 3.554-1.325 5.384-3.317 1.829 1.989 3.635 3.104 5.382 3.317h.372c.133.027.239.027.265.027 3.37.003 6.152-3.261 4.802-6.975z" fill="#ff385c"/></g></svg>`,
   geico:`<svg viewBox="0 0 48 48" width="100%" height="100%" aria-label="GEICO"><rect width="48" height="48" fill="#154BA5"/><text x="24" y="28.5" text-anchor="middle" font-family="Arial Black,Arial,Helvetica,sans-serif" font-weight="900" font-size="11.5" letter-spacing="-.3" fill="#fff">GEICO</text></svg>`,
-  gm:`<svg viewBox="0 0 48 48" width="100%" height="100%" aria-label="General Motors"><defs><linearGradient id="gmg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2aa3ff"/><stop offset="1" stop-color="#0b55c6"/></linearGradient></defs><rect width="48" height="48" rx="9" fill="url(#gmg)"/><text x="24" y="28" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-weight="500" font-size="19" fill="#fff">gm</text><rect x="14" y="33" width="20" height="2.6" fill="#fff"/></svg>`,
+  gm:`<svg viewBox="0 0 500 500" width="100%" height="100%" aria-label="General Motors"><path d="M499.999 71.3C499.999 28.0685 471.977 0 428.677 0L71.322 0.001C28.0775 0.001 0 28.015 0 71.301V428.701C0 471.931 28.022 500 71.323 500L428.677 500C471.921 500 500 471.987 500 428.699L499.999 71.3Z" fill="#000"/><path d="M407.359 170.344V302.842H370.928V175.675C370.928 166.859 365.13 161.159 356.559 161.159H335.958V302.842H299.525V161.159H264.555V302.842H228.124V129.538H366.542C391.971 129.538 407.36 145.287 407.36 170.344M200.464 129.537L200.47 309.882C200.47 331.099 190.996 370.463 129.073 370.463H113.733V338.475H129.073C153.424 338.026 163.533 327.763 163.946 310.114V302.842H133.458C109.235 302.842 92.6387 286.514 92.6387 262.035V170.344C92.6387 145.953 108.869 129.538 133.458 129.538H200.464V129.537ZM164.033 161.159H143.517C134.909 161.159 129.073 167.193 129.073 175.55V256.435C129.073 265.17 135.218 271.179 143.927 271.179H164.026L164.033 161.159ZM228.123 370.474H407.359V338.476H228.123V370.474Z" fill="#fff"/></svg>`,
   bmo:`<svg viewBox="0 0 48 48" width="100%" height="100%" aria-label="BMO"><rect width="48" height="48" fill="#fff"/><circle cx="24" cy="24" r="17" fill="#E2231A"/><path d="M13.5 30.5V17.5h4.2L24 25.6l6.3-8.1h4.2v13h-3.8v-7.4L24 31l-6.7-7.9v7.4z" fill="#fff"/><rect x="13.5" y="32.6" width="21" height="2.4" fill="#fff"/></svg>`,
   amex:`<svg viewBox="0 0 24 24" width="100%" height="100%" aria-label="American Express"><rect width="24" height="24" fill="#fff"/><path d="M16.015 14.378c0-.32-.135-.496-.344-.622-.21-.12-.464-.135-.81-.135h-1.543v2.82h.675v-1.027h.72c.24 0 .39.024.478.125.12.13.104.38.104.55v.35h.66v-.555c-.002-.25-.017-.376-.108-.516-.06-.08-.18-.18-.33-.234l.02-.008c.18-.072.48-.297.48-.747zm-.87.407l-.028-.002c-.09.053-.195.058-.33.058h-.81v-.63h.824c.12 0 .24 0 .33.05.098.048.156.147.15.255 0 .12-.045.215-.134.27zM20.297 15.837H19v.6h1.304c.676 0 1.05-.278 1.05-.884 0-.28-.066-.448-.187-.582-.153-.133-.392-.193-.73-.207l-.376-.015c-.104 0-.18 0-.255-.03-.09-.03-.15-.105-.15-.21 0-.09.017-.166.09-.21.083-.046.177-.066.272-.06h1.23v-.602h-1.35c-.704 0-.958.437-.958.84 0 .9.776.855 1.407.87.104 0 .18.015.225.06.046.03.082.106.082.18 0 .077-.035.15-.08.18-.06.053-.15.07-.277.07zM0 0v10.096L.81 8.22h1.75l.225.464V8.22h2.043l.45 1.02.437-1.013h6.502c.295 0 .56.057.756.236v-.23h1.787v.23c.307-.17.686-.23 1.12-.23h2.606l.24.466v-.466h1.918l.254.465v-.466h1.858v3.948H20.87l-.36-.6v.585h-2.353l-.256-.63h-.583l-.27.614h-1.213c-.48 0-.84-.104-1.08-.24v.24h-2.89v-.884c0-.12-.03-.12-.105-.135h-.105v1.036H6.067v-.48l-.21.48H4.69l-.202-.48v.465H2.235l-.256-.624H1.4l-.256.624H0V24h23.786v-7.108c-.27.135-.613.18-.973.18H21.09v-.255c-.21.165-.57.255-.914.255H14.71v-.9c0-.12-.018-.12-.12-.12h-.075v1.022h-1.8v-1.066c-.298.136-.643.15-.928.136h-.214v.915h-2.18l-.54-.617-.57.6H4.742v-3.93h3.61l.518.602.554-.6h2.412c.28 0 .74.03.942.225v-.24h2.177c.202 0 .644.045.903.225v-.24h3.265v.24c.163-.164.508-.24.803-.24h1.89v.24c.194-.15.464-.24.84-.24h1.176V0H0zM21.156 14.955c.004.005.006.012.01.016.01.01.024.01.032.02l-.042-.035zM23.828 13.082h.065v.555h-.065zM23.865 15.03v-.005c-.03-.025-.046-.048-.075-.07-.15-.153-.39-.215-.764-.225l-.36-.012c-.12 0-.194-.007-.27-.03-.09-.03-.15-.105-.15-.21 0-.09.03-.16.09-.204.076-.045.15-.05.27-.05h1.223v-.588h-1.283c-.69 0-.96.437-.96.84 0 .9.78.855 1.41.87.104 0 .18.015.224.06.046.03.076.106.076.18 0 .07-.034.138-.09.18-.045.056-.136.07-.27.07h-1.288v.605h1.287c.42 0 .734-.118.9-.36h.03c.09-.134.135-.3.135-.523 0-.24-.045-.39-.135-.526zM18.597 14.208v-.583h-2.235V16.458h2.235v-.585h-1.57v-.57h1.533v-.584h-1.532v-.51M13.51 8.787h.685V11.6h-.684zM13.126 9.543l-.007.006c0-.314-.13-.5-.34-.624-.217-.125-.47-.135-.81-.135H10.43v2.82h.674v-1.034h.72c.24 0 .39.03.487.12.122.136.107.378.107.548v.354h.677v-.553c0-.25-.016-.375-.11-.516-.09-.107-.202-.19-.33-.237.172-.07.472-.3.472-.75zm-.855.396h-.015c-.09.054-.195.056-.33.056H11.1v-.623h.825c.12 0 .24.004.33.05.09.04.15.128.15.25s-.047.22-.134.266zM15.92 9.373h.632v-.6h-.644c-.464 0-.804.105-1.02.33-.286.3-.362.69-.362 1.11 0 .512.123.833.36 1.074.232.238.645.31.97.31h.78l.255-.627h1.39l.262.627h1.36v-2.11l1.272 2.11h.95l.002.002V8.786h-.684v1.963l-1.18-1.96h-1.02V11.4L18.11 8.744h-1.004l-.943 2.22h-.3c-.177 0-.362-.03-.468-.134-.125-.15-.186-.36-.186-.662 0-.285.08-.51.194-.63.133-.135.272-.165.516-.165zm1.668-.108l.464 1.118v.002h-.93l.466-1.12zM2.38 10.97l.254.628H4V9.393l.972 2.205h.584l.973-2.202.015 2.202h.69v-2.81H6.118l-.807 1.904-.876-1.905H3.343v2.663L2.205 8.787h-.997L.01 11.597h.72l.26-.626h1.39zm-.688-1.705l.46 1.118-.003.002h-.915l.457-1.12zM11.856 13.62H9.714l-.85.923-.825-.922H5.346v2.82H8l.855-.932.824.93h1.302v-.94h.838c.6 0 1.17-.164 1.17-.945l-.006-.003c0-.78-.598-.93-1.128-.93zM7.67 15.853l-.014-.002H6.02v-.557h1.47v-.574H6.02v-.51H7.7l.733.82-.764.824zm2.642.33l-1.03-1.147 1.03-1.108v2.253zm1.553-1.258h-.885v-.717h.885c.24 0 .42.098.42.344 0 .243-.15.372-.42.372zM9.967 9.373v-.586H7.73V11.6h2.237v-.58H8.4v-.564h1.527V9.88H8.4v-.507" fill="#006fcf"/></svg>`,
   mastercard:`<svg viewBox="0 0 48 48" width="100%" height="100%" aria-label="Mastercard"><rect width="48" height="48" fill="#fff"/><defs><clipPath id="mcL"><circle cx="18.5" cy="24" r="10"/></clipPath></defs><circle cx="18.5" cy="24" r="10" fill="#EB001B"/><circle cx="29.5" cy="24" r="10" fill="#F79E1B"/><circle cx="29.5" cy="24" r="10" fill="#FF5F00" clip-path="url(#mcL)"/></svg>`,
@@ -678,7 +678,9 @@ function mountVisible(){
   });
 }
 setInterval(mountVisible, 1500);
+let GRACE_ON=false;
 function mount(host){
+  if(GRACE_ON) return;
   const id=host.dataset.slot, s=SLOTS[id]; if(!s || s.mounted) return;
   s.mounted=true; s.ready=false; s.error=false;
   const f=document.createElement("iframe");
@@ -957,18 +959,27 @@ function submitLead(){
 /* ---------- Grace pop-up ---------- */
 const GRACE_URL = "https://flamflix-demo.vercel.app/?avatar_id=0b314195-512a-420b-84e0-d36112f2f857&agent_id=agent_2501m6q6baq9f57vx1xtwqha13hf&name=Grace";
 const GRACE_IMG = "https://lab.anam.ai/api/avatars/0b314195-512a-420b-84e0-d36112f2f857/image/landscape?v=e47ce491dde330a5";
-// The agent page is laid out at a fixed 1200 x 730 and cropped to its call area (no page header or footer), then scaled to fit.
+// The agent page is laid out at a fixed 1200 x 730 and cropped to Grace's call area (no page header or footer).
+// Shown at full size whenever the screen allows it; scaled down only on small screens.
 // On phones it uses its own mobile layout with the page header cropped off.
 function fitGrace(){
   const pop=document.getElementById("gpop"); if(!pop.classList.contains("on")) return;
   const mob = innerWidth < 700; pop.classList.toggle("mob", mob);
   if(mob) return;
-  const st=document.getElementById("gstage"), w=st.clientWidth, h=st.clientHeight, sc=Math.min(w/1200, h/610);
-  document.getElementById("gclip").style.transform=`translate(${(w-1200*sc)/2}px,${(h-610*sc)/2}px) scale(${sc})`;
+  const st=document.getElementById("gstage"), w=st.clientWidth, h=st.clientHeight, sc=Math.min(1, w/1200, (h-32)/592);
+  const x=Math.round((w-1200*sc)/2), y=Math.round((h-592*sc)/2);
+  document.getElementById("gclip").style.transform = sc>=1 ? `translate(${x}px,${y}px)` : `translate(${x}px,${y}px) scale(${sc})`;
 }
 addEventListener("resize", fitGrace);
-function openGrace(){ const f=document.getElementById("gframe"); if(!f.src||f.src==="about:blank") f.src=GRACE_URL; document.getElementById("gpop").classList.add("on"); fitGrace(); }
-function closeGrace(){ document.getElementById("gpop").classList.remove("on"); document.getElementById("gframe").src="about:blank"; }
+function openGrace(){
+  GRACE_ON=true; document.querySelectorAll(".flick[data-slot]").forEach(h=>unmount(h));
+  const f=document.getElementById("gframe"); if(!f.src||f.src==="about:blank") f.src=GRACE_URL;
+  document.getElementById("gpop").classList.add("on"); fitGrace();
+}
+function closeGrace(){
+  document.getElementById("gpop").classList.remove("on"); document.getElementById("gframe").src="about:blank";
+  GRACE_ON=false; mountVisible();
+}
 addEventListener("keydown", e=>{ if(e.key==="Escape") closeGrace(); });
 
 /* ---------- Messaging page ---------- */
