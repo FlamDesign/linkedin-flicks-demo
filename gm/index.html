@@ -381,14 +381,18 @@ a{color:inherit;text-decoration:none}
 .grace .gcta{margin:8px 12px 12px;height:34px;border-radius:999px;background:var(--blue);color:#fff;font-weight:600;font-size:15px;display:flex;align-items:center;justify-content:center}
 .gpop{position:fixed;inset:0;z-index:120;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;padding:24px}
 .gpop.on{display:flex}
-.gpop .gbox{width:min(820px,100%);height:min(740px,100%);background:#fff;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 12px 40px rgba(0,0,0,.35)}
+.gpop .gbox{width:min(1000px,100%);height:min(650px,100%);background:#fff;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 12px 40px rgba(0,0,0,.35)}
 .gpop .ghd{display:flex;align-items:center;gap:10px;padding:10px 12px 10px 16px;border-bottom:1px solid rgba(0,0,0,.08)}
 .gpop .ghd .gav{width:36px;height:36px;border-radius:50%;background:#ddd center 20%/cover no-repeat;flex:none}
 .gpop .ghd .gn{flex:1;min-width:0;line-height:1.25}
 .gpop .ghd .gn b{display:block;font-size:15px}
 .gpop .ghd .gn span{font-size:12px;color:var(--t2)}
 .gpop .ghd .gn span i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#3ad16b;margin-right:5px;vertical-align:1px}
-.gpop iframe{flex:1;width:100%;border:0;background:#f4f2ee}
+.gpop .gstage{position:relative;flex:1;overflow:hidden;background:#f9fafb}
+.gpop .gclip{position:absolute;left:0;top:0;width:1200px;height:610px;overflow:hidden;transform-origin:0 0}
+.gpop iframe{position:absolute;left:0;top:-67px;width:1200px;height:730px;border:0;background:#f9fafb}
+.gpop.mob .gclip{width:100%;height:100%;transform:none!important}
+.gpop.mob iframe{top:-63px;width:100%;height:calc(100% + 63px)}
 @media (max-width:768px){ .gpop{padding:0} .gpop .gbox{width:100%;height:100%;border-radius:0} }
 </style>
 </head>
@@ -450,7 +454,7 @@ a{color:inherit;text-decoration:none}
   <div class="gbox">
     <div class="ghd"><span class="gav" style="background-image:url('https://lab.anam.ai/api/avatars/0b314195-512a-420b-84e0-d36112f2f857/image/landscape?v=e47ce491dde330a5')"></span><span class="gn"><b>Grace</b><span><i></i>Live · General Motors AI agent</span></span>
       <button class="icb" onclick="closeGrace()" aria-label="Close"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
-    <iframe id="gframe" title="Grace, GM AI agent" allow="microphone; camera; autoplay; fullscreen; clipboard-write"></iframe>
+    <div class="gstage" id="gstage"><div class="gclip" id="gclip"><iframe id="gframe" title="Grace, GM AI agent" allow="microphone; camera; autoplay; fullscreen; clipboard-write"></iframe></div></div>
   </div>
 </div>
 <button class="gpill" id="gpill" onclick="toggleGuide()" aria-expanded="false">Ad formats <i id="gcount"></i></button>
@@ -953,7 +957,17 @@ function submitLead(){
 /* ---------- Grace pop-up ---------- */
 const GRACE_URL = "https://flamflix-demo.vercel.app/?avatar_id=0b314195-512a-420b-84e0-d36112f2f857&agent_id=agent_2501m6q6baq9f57vx1xtwqha13hf&name=Grace";
 const GRACE_IMG = "https://lab.anam.ai/api/avatars/0b314195-512a-420b-84e0-d36112f2f857/image/landscape?v=e47ce491dde330a5";
-function openGrace(){ const f=document.getElementById("gframe"); if(!f.src||f.src==="about:blank") f.src=GRACE_URL; document.getElementById("gpop").classList.add("on"); }
+// The agent page is laid out at a fixed 1200 x 730 and cropped to its call area (no page header or footer), then scaled to fit.
+// On phones it uses its own mobile layout with the page header cropped off.
+function fitGrace(){
+  const pop=document.getElementById("gpop"); if(!pop.classList.contains("on")) return;
+  const mob = innerWidth < 700; pop.classList.toggle("mob", mob);
+  if(mob) return;
+  const st=document.getElementById("gstage"), w=st.clientWidth, h=st.clientHeight, sc=Math.min(w/1200, h/610);
+  document.getElementById("gclip").style.transform=`translate(${(w-1200*sc)/2}px,${(h-610*sc)/2}px) scale(${sc})`;
+}
+addEventListener("resize", fitGrace);
+function openGrace(){ const f=document.getElementById("gframe"); if(!f.src||f.src==="about:blank") f.src=GRACE_URL; document.getElementById("gpop").classList.add("on"); fitGrace(); }
 function closeGrace(){ document.getElementById("gpop").classList.remove("on"); document.getElementById("gframe").src="about:blank"; }
 addEventListener("keydown", e=>{ if(e.key==="Escape") closeGrace(); });
 
