@@ -1068,7 +1068,7 @@ const PHONE = matchMedia("(max-width:1100px)");  // right rail (Spotlight, compa
 function guideCount(){ return GUIDE.filter(g=>!(g[4] && PHONE.matches)).length; }
 function renderGuide(){
   const items = GUIDE.filter(g=>!(g[4] && PHONE.matches));
-  document.getElementById("gpanel").innerHTML = items.map(([t,h,a,b],i)=>`<button class="gitem" data-h="${h}" data-a="${a}" onclick="jump('${h}','${a}')"><span class="n">${i+1}</span>${t}<span class="b">${b}</span></button>`).join("");
+  document.getElementById("gpanel").innerHTML = items.map(([t,h,a,b],i)=>`<button class="gitem" data-h="${h}" data-a="${a}" onclick="jump('${h}','${a}')"><span class="n">${i+1}</span>${t}</button>`).join("");
   document.getElementById("gcount").textContent=items.length;
   document.querySelectorAll(".gitem").forEach(el=>el.classList.toggle("cur", el.dataset.a===CUR_ANCHOR));
 }
