@@ -386,7 +386,7 @@ a{color:inherit;text-decoration:none}
   </div>
   <div class="dock" id="dock">
     <div class="bar" onclick="toggleDock()">
-      <span class="av" id="dock-av"></span><b>Messaging</b><span class="bdg" id="dock-bdg">2</span>
+      <span class="av" id="dock-av"></span><b>Messaging</b><span class="bdg" id="dock-bdg">1</span>
       <span class="ics">
         <button class="icb" aria-label="More" onclick="event.stopPropagation()"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></button>
         <button class="icb" aria-label="Compose" onclick="event.stopPropagation()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-9"/><path d="M18 2l4 4-9 9H9v-4z"/></svg></button>
@@ -459,17 +459,6 @@ const BRANDS = {
       {n:"Home loan", url:"https://www.bmo.com/en-us/main/personal/mortgages/buying-a-home/"},
       {n:"Car loan", url:"https://www.bmo.com/en-us/main/personal/loans-and-lines-of-credit/auto-loan-calculators"},
       {n:"Boat loan", url:"https://www.bmo.com/en-us/main/personal/loans-and-lines-of-credit/auto-loan-calculators"}] },
-  logitech: { name:"Logitech", domain:"logitech.com", url:"https://www.logitech.com/en-us/shop/p/mx-master-3s", ar:"1/1", dark:true,
-    src:"https://native-ads-dev.appless.workers.dev/6a90bb2a3252dba34b486be9_wli48d/ad.js",
-    variants:[
-      {n:"MX Master 3S in Graphite", url:"https://www.logitech.com/en-us/shop/p/mx-master-3s"},
-      {n:"MX Master 3S in Pale Grey", url:"https://www.logitech.com/en-us/shop/p/mx-master-3s"}] },
-  acer: { name:"Acer", domain:"store.acer.com", url:"https://store.acer.com/en-us/", ar:"9/16", dark:true,
-    src:"https://storage.googleapis.com/bucket-fi-development-apps-5b0640d5/app/abc/videos/eeeu318dko8uchkx61k7dwza.js",
-    variants:[
-      {n:"Predator Helios Neo 16 AI", url:"https://store.acer.com/en-us/predator-helios-neo-16-ai-gaming-laptop-phn16-73-97fv"},
-      {n:"Acer Chromebook 314", url:"https://store.acer.com/en-us/acer-chromebook-314-cboa314-2h-8878"},
-      {n:"Nitro V 16 AI", url:"https://store.acer.com/en-us/nitro-v-16-ai-gaming-laptop-anv16-61-r2qy"}] },
   amex: { name:"American Express", domain:"americanexpress.com", url:"https://www.americanexpress.com/us/credit-cards/", ar:"1/1",
     src:"https://native-ads-dev.appless.workers.dev/f41m4u/ad.js", adConfig:'window.AD_CONFIG=window.AD_CONFIG||{};window.AD_CONFIG.dsp="house";window.AD_CONFIG.clickTracker={"mode":"exit","template":""};',
     variants:[
@@ -556,11 +545,9 @@ const PEOPLE = {
 const UNS_CREATOR = "https://images.unsplash.com/photo-1555383004-514c5437ec87?w=700&q=80&auto=format&fit=crop";
 const UNS_HIRE = "https://images.unsplash.com/photo-1563714272638-882a6309ba7d?w=900&q=80&auto=format&fit=crop";
 const LG = {
-  acer:`<svg viewBox="0 0 48 48" width="100%" height="100%" aria-label="Acer"><rect width="48" height="48" fill="#fff"/><g transform="translate(5 5) scale(1.583)"><path d="M23.943 9.364c-.085-.113-.17-.198-.595-.226-.113 0-.453-.029-1.048-.029-1.56 0-2.636.482-3.175 1.417.142-.935-.765-1.417-2.749-1.417-2.324 0-3.798.935-4.393 2.834-.226.709-.226 1.276-.056 1.73h-.567c-.425.027-.992.056-1.36.056-.85 0-1.39-.142-1.588-.425-.17-.255-.17-.737.057-1.446.368-1.162 1.247-1.672 2.664-1.672.737 0 1.445.085 1.445.085.085 0 .142-.113.142-.198l-.028-.085-.057-.397c-.028-.255-.227-.397-.567-.453-.311-.029-.567-.029-.907-.029h-.028c-1.842 0-3.146.624-3.854 1.814.255-1.219-.596-1.814-2.551-1.814-1.105 0-1.9.029-2.353.085-.368.057-.595.199-.68.454l-.17.51c-.028.085.029.142.142.142.085 0 .425-.057.992-.086a24.816 24.816 0 0 1 1.672-.085c1.077 0 1.559.284 1.389.822-.029.114-.114.199-.255.227-1.02.17-1.842.284-2.438.369-1.7.226-2.692.736-2.947 1.587-.369 1.162.538 1.728 2.72 1.728 1.078 0 2.013-.056 2.75-.198.425-.085.652-.17.737-.453l.396-1.304c-.028 1.304.85 1.955 2.721 1.955.794 0 1.559-.028 1.927-.085.369-.056.567-.141.652-.425l.085-.396c.397.623 1.276.935 2.608.935 1.417 0 2.239-.029 2.465-.114a.523.523 0 0 0 .369-.311l.028-.085.17-.539c.029-.085-.028-.142-.142-.142l-.906.057c-.596.029-1.077.057-1.418.057-.651 0-1.076-.057-1.332-.142-.368-.142-.538-.397-.51-.822l2.863-.368c1.275-.17 2.154-.567 2.579-1.19l-.992 3.315c-.028.057 0 .114.028.142.029.028.085.057.199.057h1.19c.198 0 .283-.114.312-.199l1.048-3.656c.142-.481.567-.708 1.36-.708.71 0 1.22 0 1.56.028h.028c.057 0 .17-.028.255-.17l.17-.51c0-.085 0-.17-.057-.227zM4.841 13.73c-.368.057-.907.085-1.587.085-1.219 0-1.729-.255-1.587-.737.113-.34.425-.567.935-.624l2.75-.368zm12.669-2.95c-.114.369-.652.624-1.616.766l-2.295.311.056-.198c.199-.624.454-1.02.794-1.247.34-.227.907-.34 1.7-.34 1.05.028 1.503.255 1.36.708Z" fill="#83b81a"/></g></svg>`,
   airbnb:`<svg viewBox="0 0 48 48" width="100%" height="100%" aria-label="Airbnb"><rect width="48" height="48" fill="#fff"/><g transform="translate(10 10) scale(1.167)"><path d="M12.001 18.275c-1.353-1.697-2.148-3.184-2.413-4.457-.263-1.027-.16-1.848.291-2.465.477-.71 1.188-1.056 2.121-1.056s1.643.345 2.12 1.063c.446.61.558 1.432.286 2.465-.291 1.298-1.085 2.785-2.412 4.458zm9.601 1.14c-.185 1.246-1.034 2.28-2.2 2.783-2.253.98-4.483-.583-6.392-2.704 3.157-3.951 3.74-7.028 2.385-9.018-.795-1.14-1.933-1.695-3.394-1.695-2.944 0-4.563 2.49-3.927 5.382.37 1.565 1.352 3.343 2.917 5.332-.98 1.085-1.91 1.856-2.732 2.333-.636.344-1.245.558-1.828.609-2.679.399-4.778-2.2-3.825-4.88.132-.345.395-.98.845-1.961l.025-.053c1.464-3.178 3.242-6.79 5.285-10.795l.053-.132.58-1.116c.45-.822.635-1.19 1.351-1.643.346-.21.77-.315 1.246-.315.954 0 1.698.558 2.016 1.007.158.239.345.557.582.953l.558 1.089.08.159c2.041 4.004 3.821 7.608 5.279 10.794l.026.025.533 1.22.318.764c.243.613.294 1.222.213 1.858zm1.22-2.39c-.186-.583-.505-1.271-.9-2.094v-.03c-1.889-4.006-3.642-7.608-5.307-10.844l-.111-.163C15.317 1.461 14.468 0 12.001 0c-2.44 0-3.476 1.695-4.535 3.898l-.081.16c-1.669 3.236-3.421 6.843-5.303 10.847v.053l-.559 1.22c-.21.504-.317.768-.345.847C-.172 20.74 2.611 24 5.98 24c.027 0 .132 0 .265-.027h.372c1.75-.213 3.554-1.325 5.384-3.317 1.829 1.989 3.635 3.104 5.382 3.317h.372c.133.027.239.027.265.027 3.37.003 6.152-3.261 4.802-6.975z" fill="#ff385c"/></g></svg>`,
   geico:`<svg viewBox="0 0 48 48" width="100%" height="100%" aria-label="GEICO"><rect width="48" height="48" fill="#154BA5"/><text x="24" y="28.5" text-anchor="middle" font-family="Arial Black,Arial,Helvetica,sans-serif" font-weight="900" font-size="11.5" letter-spacing="-.3" fill="#fff">GEICO</text></svg>`,
   bmo:`<svg viewBox="0 0 48 48" width="100%" height="100%" aria-label="BMO"><rect width="48" height="48" fill="#fff"/><circle cx="24" cy="24" r="17" fill="#E2231A"/><path d="M13.5 30.5V17.5h4.2L24 25.6l6.3-8.1h4.2v13h-3.8v-7.4L24 31l-6.7-7.9v7.4z" fill="#fff"/><rect x="13.5" y="32.6" width="21" height="2.4" fill="#fff"/></svg>`,
-  logitech:`<svg viewBox="0 0 48 48" width="100%" height="100%" aria-label="Logitech"><rect width="48" height="48" fill="#000"/><g transform="translate(8 8) scale(1.333)"><path d="M24 5.098a1.35 1.35 0 0 1-1.35 1.35 1.35 1.35 0 0 1-1.352-1.35 1.35 1.35 0 0 1 1.351-1.351A1.35 1.35 0 0 1 24 5.097zM16.549 18.31a2.289 2.289 0 0 1-2.322-2.322H12.2c0 2.449 1.9 4.264 4.306 4.264s4.348-1.857 4.348-4.264H18.87c-.043 1.351-1.056 2.322-2.322 2.322zm5.108-2.828h1.984V7.377h-1.984zM0 15.483h1.984V4H0v11.483zm7.135-8.359c-2.449 0-4.307 1.858-4.307 4.264a4.27 4.27 0 0 0 4.307 4.306c2.406 0 4.306-1.858 4.306-4.264S9.583 7.124 7.135 7.124zm0 6.628c-1.31 0-2.322-1.013-2.322-2.364a2.289 2.289 0 0 1 2.322-2.322 2.289 2.289 0 0 1 2.321 2.322c0 1.309-.97 2.364-2.321 2.364zm13.635-4.77V7.377h-2.828c-.464-.21-.929-.253-1.393-.253-2.449 0-4.348 1.858-4.348 4.306 0 2.449 1.9 4.264 4.306 4.264s4.306-1.858 4.306-4.264c0-.844-.254-1.604-.676-2.195zm-4.221 4.77c-1.309 0-2.322-1.013-2.322-2.364a2.289 2.289 0 0 1 2.322-2.322 2.289 2.289 0 0 1 2.322 2.322c0 1.309-1.056 2.364-2.322 2.364Z" fill="#fff"/></g></svg>`,
   amex:`<svg viewBox="0 0 24 24" width="100%" height="100%" aria-label="American Express"><rect width="24" height="24" fill="#fff"/><path d="M16.015 14.378c0-.32-.135-.496-.344-.622-.21-.12-.464-.135-.81-.135h-1.543v2.82h.675v-1.027h.72c.24 0 .39.024.478.125.12.13.104.38.104.55v.35h.66v-.555c-.002-.25-.017-.376-.108-.516-.06-.08-.18-.18-.33-.234l.02-.008c.18-.072.48-.297.48-.747zm-.87.407l-.028-.002c-.09.053-.195.058-.33.058h-.81v-.63h.824c.12 0 .24 0 .33.05.098.048.156.147.15.255 0 .12-.045.215-.134.27zM20.297 15.837H19v.6h1.304c.676 0 1.05-.278 1.05-.884 0-.28-.066-.448-.187-.582-.153-.133-.392-.193-.73-.207l-.376-.015c-.104 0-.18 0-.255-.03-.09-.03-.15-.105-.15-.21 0-.09.017-.166.09-.21.083-.046.177-.066.272-.06h1.23v-.602h-1.35c-.704 0-.958.437-.958.84 0 .9.776.855 1.407.87.104 0 .18.015.225.06.046.03.082.106.082.18 0 .077-.035.15-.08.18-.06.053-.15.07-.277.07zM0 0v10.096L.81 8.22h1.75l.225.464V8.22h2.043l.45 1.02.437-1.013h6.502c.295 0 .56.057.756.236v-.23h1.787v.23c.307-.17.686-.23 1.12-.23h2.606l.24.466v-.466h1.918l.254.465v-.466h1.858v3.948H20.87l-.36-.6v.585h-2.353l-.256-.63h-.583l-.27.614h-1.213c-.48 0-.84-.104-1.08-.24v.24h-2.89v-.884c0-.12-.03-.12-.105-.135h-.105v1.036H6.067v-.48l-.21.48H4.69l-.202-.48v.465H2.235l-.256-.624H1.4l-.256.624H0V24h23.786v-7.108c-.27.135-.613.18-.973.18H21.09v-.255c-.21.165-.57.255-.914.255H14.71v-.9c0-.12-.018-.12-.12-.12h-.075v1.022h-1.8v-1.066c-.298.136-.643.15-.928.136h-.214v.915h-2.18l-.54-.617-.57.6H4.742v-3.93h3.61l.518.602.554-.6h2.412c.28 0 .74.03.942.225v-.24h2.177c.202 0 .644.045.903.225v-.24h3.265v.24c.163-.164.508-.24.803-.24h1.89v.24c.194-.15.464-.24.84-.24h1.176V0H0zM21.156 14.955c.004.005.006.012.01.016.01.01.024.01.032.02l-.042-.035zM23.828 13.082h.065v.555h-.065zM23.865 15.03v-.005c-.03-.025-.046-.048-.075-.07-.15-.153-.39-.215-.764-.225l-.36-.012c-.12 0-.194-.007-.27-.03-.09-.03-.15-.105-.15-.21 0-.09.03-.16.09-.204.076-.045.15-.05.27-.05h1.223v-.588h-1.283c-.69 0-.96.437-.96.84 0 .9.78.855 1.41.87.104 0 .18.015.224.06.046.03.076.106.076.18 0 .07-.034.138-.09.18-.045.056-.136.07-.27.07h-1.288v.605h1.287c.42 0 .734-.118.9-.36h.03c.09-.134.135-.3.135-.523 0-.24-.045-.39-.135-.526zM18.597 14.208v-.583h-2.235V16.458h2.235v-.585h-1.57v-.57h1.533v-.584h-1.532v-.51M13.51 8.787h.685V11.6h-.684zM13.126 9.543l-.007.006c0-.314-.13-.5-.34-.624-.217-.125-.47-.135-.81-.135H10.43v2.82h.674v-1.034h.72c.24 0 .39.03.487.12.122.136.107.378.107.548v.354h.677v-.553c0-.25-.016-.375-.11-.516-.09-.107-.202-.19-.33-.237.172-.07.472-.3.472-.75zm-.855.396h-.015c-.09.054-.195.056-.33.056H11.1v-.623h.825c.12 0 .24.004.33.05.09.04.15.128.15.25s-.047.22-.134.266zM15.92 9.373h.632v-.6h-.644c-.464 0-.804.105-1.02.33-.286.3-.362.69-.362 1.11 0 .512.123.833.36 1.074.232.238.645.31.97.31h.78l.255-.627h1.39l.262.627h1.36v-2.11l1.272 2.11h.95l.002.002V8.786h-.684v1.963l-1.18-1.96h-1.02V11.4L18.11 8.744h-1.004l-.943 2.22h-.3c-.177 0-.362-.03-.468-.134-.125-.15-.186-.36-.186-.662 0-.285.08-.51.194-.63.133-.135.272-.165.516-.165zm1.668-.108l.464 1.118v.002h-.93l.466-1.12zM2.38 10.97l.254.628H4V9.393l.972 2.205h.584l.973-2.202.015 2.202h.69v-2.81H6.118l-.807 1.904-.876-1.905H3.343v2.663L2.205 8.787h-.997L.01 11.597h.72l.26-.626h1.39zm-.688-1.705l.46 1.118-.003.002h-.915l.457-1.12zM11.856 13.62H9.714l-.85.923-.825-.922H5.346v2.82H8l.855-.932.824.93h1.302v-.94h.838c.6 0 1.17-.164 1.17-.945l-.006-.003c0-.78-.598-.93-1.128-.93zM7.67 15.853l-.014-.002H6.02v-.557h1.47v-.574H6.02v-.51H7.7l.733.82-.764.824zm2.642.33l-1.03-1.147 1.03-1.108v2.253zm1.553-1.258h-.885v-.717h.885c.24 0 .42.098.42.344 0 .243-.15.372-.42.372zM9.967 9.373v-.586H7.73V11.6h2.237v-.58H8.4v-.564h1.527V9.88H8.4v-.507" fill="#006fcf"/></svg>`,
   mastercard:`<svg viewBox="0 0 48 48" width="100%" height="100%" aria-label="Mastercard"><rect width="48" height="48" fill="#fff"/><defs><clipPath id="mcL"><circle cx="18.5" cy="24" r="10"/></clipPath></defs><circle cx="18.5" cy="24" r="10" fill="#EB001B"/><circle cx="29.5" cy="24" r="10" fill="#F79E1B"/><circle cx="29.5" cy="24" r="10" fill="#FF5F00" clip-path="url(#mcL)"/></svg>`,
   cross:`<span style="display:grid;place-items:center;width:100%;height:100%;background:#fff"><img src="https://cross.com/cdn/shop/files/Cross_Secondary_Logo_Horizontal_Black_1_color.png?v=1714793782&width=300" alt="Cross" style="width:86%;display:block"></span>`,
@@ -608,7 +595,7 @@ function navHTML(active){
       ${it("home","Home",IC.home,"",true,"#/feed")}
       ${it("net","My Network",IC.net,"2")}
       ${it("jobs","Jobs",IC.jobs)}
-      ${it("msg","Messaging",IC.msg,"2",true,"#/messaging")}
+      ${it("msg","Messaging",IC.msg,"1",true,"#/messaging")}
       ${it("bell","Notifications",IC.bell,"12")}
       <a class="gi" href="#/feed"><span class="me">${ME_AV()}</span><span class="caret">Me${IC.caret}</span></a>
       <span class="gsep"></span>
@@ -794,12 +781,6 @@ Tap through the three finishes below and tell me which one your clients would ke
     ${flick("feed-cross","cross")}
     ${actions(["642","58","12"])}</article>`;
 
-  const instream = `<article class="card post" data-anchor="feed-instream">
-    <div class="phead"><span class="lg round">${PEOPLE.priya.av()}</span><div class="meta"><div class="n">${PEOPLE.priya.n} <small>· ${PEOPLE.priya.deg}</small></div><div class="s">${PEOPLE.priya.h}</div><div class="s">1d · ${GLOBE}</div></div>
-      <div class="r"><button class="follow">+ Follow</button><button class="icb">${DOTS}</button></div></div>
-    <div class="ptext">Three habits that cut my meeting time in half this quarter. Full breakdown in the video.</div>
-    <div class="vwrap istream" id="istream">${instreamInner()}</div>
-    ${actions(["3,402","211","96"])}</article>`;
 
   document.getElementById("feed").innerHTML = `
     <div class="card share"><div class="row"><span class="sav">${ME_AV()}</span><button class="inp">Start a post</button></div>
@@ -809,11 +790,11 @@ Tap through the three finishes below and tell me which one your clients would ke
     ${amexSq}
     ${organic("maya","5h","Hiring: two senior product designers for our grid analytics team. Remote across the US. If you like hard problems with real-world impact, my DMs are open. <span class=\"tag\">#hiring</span>",["1,106","84","63"],["sam","likes this"],hiringImg())}
     ${crossTLA}
-    ${instream}
-    ${airbnb}
     ${organic("lena","8h","Quick reminder for anyone job hunting this month: a short note to the hiring manager after you apply still works. Keep it to three lines.",["2,311","156","120"],["dan","commented on this"])}
-    ${geico}
+    ${airbnb}
     ${organic("sam","9h","Our team moved on-call handovers to a 15 minute written note instead of a meeting. Fewer dropped threads, and people actually read it.",["387","29","6"])}
+    ${geico}
+    ${organic("priya","1d","Three habits that cut my meeting time in half this quarter. Full breakdown in the video.",["3,402","211","96"],null,`<div class="vwrap istream"><div class="creatorvid" style="background-image:linear-gradient(180deg,rgba(0,0,0,.05) 40%,rgba(0,0,0,.7)),url('${UNS_CREATOR}')"><div class="play"><span>${IC.play}</span></div><h5>3 habits that cut my meetings in half</h5><small>1:42 · ${PEOPLE.priya.n}</small></div></div>`)}
     ${mastercard}`;
 
   document.getElementById("rrail").innerHTML = `
@@ -835,41 +816,7 @@ Tap through the three finishes below and tell me which one your clients would ke
   observeFlicks();
 }
 
-/* ---------- In-stream pre-roll ---------- */
-let IS = { t:null, left:15, skipAt:5, done:false };
-function instreamInner(){
-  return `${flick("is-logi","logitech")}
-    <div class="ad-ov"><button class="ad-chip" onclick="shop('is-logi')">Ad <i>· <span id="is-left">0:15</span> · ${BRANDS.logitech.domain}</i> ${IC.ext}</button>
-      <button class="skip" id="is-skip" disabled onclick="skipPreroll()">Video in 5</button>
-      <span class="prog"><i id="is-prog"></i></span></div>`;
-}
-function startPreroll(){
-  clearInterval(IS.t); IS.left=15; IS.done=false;
-  const el=document.getElementById("is-left"), sk=document.getElementById("is-skip"), pr=document.getElementById("is-prog");
-  IS.t=setInterval(()=>{
-    if(!document.getElementById("is-left")){ clearInterval(IS.t); return; }
-    const sw=SLOTS["is-logi"]; if(!sw||!sw.mounted) return;
-    IS.left=Math.max(0,IS.left-1); const el2=document.getElementById("is-left"); el2.textContent="0:"+String(IS.left).padStart(2,"0");
-    const p=document.getElementById("is-prog"); p.style.width=((15-IS.left)/15*100)+"%";
-    const s=document.getElementById("is-skip"); const el3=15-IS.left;
-    if(el3>=IS.skipAt){ s.disabled=false; s.textContent="Skip ad ›"; } else { s.textContent="Video in "+(IS.skipAt-el3); }
-    if(IS.left===0) clearInterval(IS.t);
-  },1000);
-}
-onReady["is-logi"] = ()=>{ if(!IS.done) startPreroll(); };
-function skipPreroll(){
-  clearInterval(IS.t); IS.done=true;
-  const host=document.querySelector('.flick[data-slot="is-logi"]'); if(host) unmount(host);
-  delete SLOTS["is-logi"];
-  document.getElementById("istream").innerHTML = `<div class="creatorvid" style="background-image:linear-gradient(180deg,rgba(0,0,0,.05) 40%,rgba(0,0,0,.7)),url('${UNS_CREATOR}')"><button class="again" onclick="replayPreroll()">Replay ad</button><div class="play"><span>${IC.play}</span></div><h5>3 habits that cut my meetings in half</h5><small>1:42 · ${PEOPLE.priya.n}</small></div>`;
-}
-function replayPreroll(){
-  IS.done=false;
-  document.getElementById("istream").innerHTML = instreamInner();
-  SLOTS["is-logi"] && observeFlicks();
-}
-
-/* ---------- Conversation ads (BMO, Acer) ---------- */
+/* ---------- Conversation ad (BMO) ---------- */
 const CONVOS = {
   bmo: { sender:"BMO", date:"Nov 2", time:"9:14 AM", preview:"Big plans? We're here for them",
     intro:()=>`Hi ${ME.first}, big plans this year? Tap through home, car and boat loans in the video, then pick what you'd like to do next.`,
@@ -879,16 +826,7 @@ const CONVOS = {
     lead:{ sub:"Home, car and boat loans", lead:"Tell us what you're planning and a BMO loan specialist will get in touch.", q:"Which loan are you interested in?",
       extra:`<label>Estimated amount</label><select><option>Under $25,000</option><option selected>$25,000 to $100,000</option><option>Over $100,000</option></select>`,
       fine:"The loan above is pre-selected from the one you last viewed in the video. Submitting shares your info with BMO, per their privacy policy. LinkedIn will always notify you when you share information.",
-      thanks:m=>`Thanks ${ME.first}. A BMO loan specialist will be in touch about your <b>${esc(m.toLowerCase())}</b>.` } },
-  acer: { sender:"Acer for Business", date:"Nov 1", time:"4:02 PM", preview:"Refreshing laptops for your team?",
-    intro:()=>`Hi ${ME.first}, refreshing laptops for your team this year? Tap through three Acer models in the video, then pick what you'd like to do next.`,
-    buy:"Buy the", buyReply:v=>`Here's the ${esc(v)} on the Acer Store.`,
-    compare:`<p>Quick guide to the three in the video:</p><ul><li><b>Predator Helios Neo 16 AI</b>: for heavy creative, 3D and gaming work</li><li><b>Acer Chromebook 314</b>: light and simple for frontline and shared desks</li><li><b>Nitro V 16 AI</b>: strong performance at a lower price</li></ul>`,
-    quote:"Get a business quote",
-    lead:{ sub:"Laptops for teams, with volume pricing", lead:"Tell us about your team and an Acer for Business rep will send a quote.", q:"Which model are you interested in?",
-      extra:`<label>How many laptops?</label><select><option>10 to 49</option><option selected>50 to 249</option><option>250 or more</option></select>`,
-      fine:"The model above is pre-selected from the one you last viewed in the video. Submitting shares your info with Acer, per their privacy policy. LinkedIn will always notify you when you share information.",
-      thanks:m=>`Thanks ${ME.first}. A rep will reach out about the <b>${esc(m)}</b> for ${esc(ME.company)} within one business day.` } }
+      thanks:m=>`Thanks ${ME.first}. A BMO loan specialist will be in touch about your <b>${esc(m.toLowerCase())}</b>.` } }
 };
 const convoKey = slot => slot.split("-")[1];
 function convoStart(slot){
@@ -952,7 +890,6 @@ function toggleDock(){ const d=document.getElementById("dock"); d.classList.togg
 function threadRows(where){
   const T=[
     {t:"bmo", lg:LG.bmo, sq:true, n:"BMO", p:"Sponsored · Big plans? We're here for them", d:"Nov 2", unread:true},
-    {t:"acer", lg:LG.acer, sq:true, n:"Acer for Business", p:"Sponsored · Refreshing laptops for your team?", d:"Nov 1", unread:true},
     {t:"cross", lg:LG.cross, sq:true, n:"Cross", p:"Sponsored · Gifts your clients will keep", d:"Nov 1"},
     {t:"sam", lg:PEOPLE.sam.av(), n:"Sam Whitaker", p:"Sam: Works for me, see you at 10", d:"Oct 31"},
     {t:"dan", lg:PEOPLE.dan.av(), n:"Daniel Brooks", p:"You: Thanks, will send the deck today", d:"Oct 30"},
@@ -1036,8 +973,7 @@ function pickThread(t){
    ===================================================================== */
 const GUIDE = [  // [format, route, anchor, brand, desktop only]
   ["In-feed ads","#/feed","feed-amex","6 brands"],
-  ["Conversation ad with Lead Gen Form","#/feed","@convo","BMO · Acer"],
-  ["In-stream video ad","#/feed","feed-instream","Logitech"],
+  ["Conversation ad with Lead Gen Form","#/feed","@convo","BMO"],
   ["Spotlight ad","#/feed","spot-amex","Amex",true],
   ["Message ad with companion banner","#/messaging/cross","msg-cross","Cross",true]
 ];
