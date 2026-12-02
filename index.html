@@ -734,6 +734,12 @@ function renderFeed(){
     ${hbar("feed-salesforce","salesforce","Agentforce for ","Request demo")}
     ${actions(["2,017","143","88"])}</article>`;
 
+  const deelPost = `<article class="card post" data-anchor="feed-deel">${promotedHead("deel")}
+    <div class="ptext">Month-end close, onboarding paperwork, compliance checks. See what Deel takes off your finance and HR teams' plate.</div>
+    ${flick("feed-deel","deel")}
+    ${hbar("feed-deel","deel","Deel for ","Request demo")}
+    ${actions(["1,486","102","37"])}</article>`;
+
   const adobeTLA = `<article class="card post" data-anchor="feed-adobe">
     <div class="phead"><span class="lg round">${PEOPLE.ava.av()}</span><div class="meta"><div class="n">${PEOPLE.ava.n} <small>· ${PEOPLE.ava.deg}</small></div><div class="s">${PEOPLE.ava.h}</div><div class="s">Promoted by Adobe Express</div></div>
       <div class="r"><button class="follow">+ Follow</button><button class="icb">${DOTS}</button></div></div>
@@ -754,6 +760,7 @@ Here's how sales, HR and marketing each use Adobe Express. Tap through the three
     ${adobeTLA}
     ${organic("lena","8h","Quick reminder for anyone job hunting this month: a short note to the hiring manager after you apply still works. Keep it to three lines.",["2,311","156","120"],["dan","commented on this"])}
     ${organic("sam","9h","Our team moved on-call handovers to a 15 minute written note instead of a meeting. Fewer dropped threads, and people actually read it.",["387","29","6"])}
+    ${deelPost}
     ${organic("priya","1d","Three habits that cut my meeting time in half this quarter. Full breakdown in the video.",["3,402","211","96"],null,`<div class="vwrap istream"><div class="creatorvid" style="background-image:linear-gradient(180deg,rgba(0,0,0,.05) 40%,rgba(0,0,0,.7)),url('${UNS_CREATOR}')"><div class="play"><span>${IC.play}</span></div><h5>3 habits that cut my meetings in half</h5><small>1:42 · ${PEOPLE.priya.n}</small></div></div>`)}
 `;
 
@@ -932,12 +939,12 @@ function pickThread(t){
    Ad selector
    ===================================================================== */
 const GUIDE = [  // [format, route, anchor, brand, desktop only]
-  ["In-feed ads","#/feed","feed-salesforce","Salesforce · Adobe Express"],
+  ["In-feed ads","#/feed","feed-salesforce","Salesforce · Adobe Express · Deel"],
   ["Conversation ad with Lead Gen Form","#/feed","@convo","Deel"],
   ["Spotlight ad","#/feed","spot-salesforce","Salesforce",true],
   ["Message ad with companion banner","#/messaging/adobe","msg-adobe","Adobe Express",true]
 ];
-const GROUP = { "feed-salesforce": ["feed-adobe"] };  // other in-feed examples, highlighted as they scroll into view
+const GROUP = { "feed-salesforce": ["feed-adobe","feed-deel"] };  // other in-feed examples, highlighted as they scroll into view
 let groupObs=null;
 function watchGroup(a){
   if(groupObs){ groupObs.disconnect(); groupObs=null; }
